@@ -6,6 +6,10 @@ A simple Flask web application containerized using Docker.
 
 This project demonstrates the process of packaging a Python application into a Docker container and running it locally.
 
+## Application Screenshot
+
+![Dockerized Flask Application](screenshot.png)
+
 ## Technologies Used
 
 - Python
